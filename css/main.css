@@ -1256,6 +1256,23 @@ input::-moz-focus-inner {
     color: #ffffff;
 }
 
+.display-11 {
+  font-family: "Montserrat", sans-serif;
+ /*
+  font-optical-sizing: auto;
+ */
+  letter-spacing: -0.09rem;
+  font-size: 3rem;
+  font-weight: 1000;
+  font-style: normal;
+  margin-top: 4rem;
+  margin-bottom: 1rem;
+}
+ 
+.display-11--light {
+    color: #ffffff;
+}
+
 .title-stretch {
     transform: scaleY(1.3);
     transform-origin: bottom;
@@ -1393,6 +1410,10 @@ input::-moz-focus-inner {
     .display-1 {
         font-size: 4rem;
     }
+
+     .display-11 {
+        font-size: 2rem;
+    }
  
     .subhead {
         font-size: 1.5rem;
@@ -1417,6 +1438,11 @@ input::-moz-focus-inner {
         font-size: 3rem;
         margin-bottom: 3.6rem;
     }
+
+     .display-11 {
+        font-size: 2rem;
+        margin-bottom: 3.6rem;
+    }
  
     .subhead {
         margin-bottom: 2.4rem;
@@ -1428,12 +1454,20 @@ input::-moz-focus-inner {
     .display-1 {
         font-size: 3rem;
     }
+
+      .display-11 {
+        font-size: 2rem;
+    }
  
 }
  
 @media only screen and (max-width:500px) {
     .display-1 {
         font-size: 3rem;
+    }
+
+      .display-11 {
+        font-size: 2rem;
     }
  
     .subhead {
@@ -1454,6 +1488,10 @@ input::-moz-focus-inner {
 @media only screen and (max-width:400px) {
     .display-1 {
         font-size: 3rem;
+    }
+
+      .display-11 {
+        font-size: 2rem;
     }
  
 }
